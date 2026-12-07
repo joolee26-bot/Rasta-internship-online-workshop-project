@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raasta Internship Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Raasta Internship Board</h1>
+        <p>Find the right internship for your future.</p>
+    </header>
+
+    <main>
+        <section aria-labelledby="find-heading">
+            <h2 id="find-heading">Find Internships</h2>
+
+            <div class="filters">
+
+                <div class="filter-group">
+                    <label for="searchInput">Search by title or skill</label>
+                    <input
+                        type="search"
+                        id="searchInput"
+                        placeholder="Search internships..."
+                    >
+                </div>
+
+                <div class="filter-group checkbox-group">
+                    <label for="remoteOnly">Remote only</label>
+                    <input type="checkbox" id="remoteOnly">
+                </div>
+
+                <div class="filter-group">
+                    <label for="minStipend">Minimum stipend</label>
+                    <select id="minStipend">
+                        <option value="0">Any</option>
+                        <option value="10000">₹10,000</option>
+                        <option value="15000">₹15,000</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <p id="resultCount" aria-live="polite" aria-atomic="true">
+                Loading internships...
+            </p>
+
+            <p id="loading" role="status">Loading internships...</p>
+
+            <div id="error" role="alert" hidden>
+                <p>Something went wrong. Please try again.</p>
+                <button id="retryBtn" type="button">Try again</button>
+            </div>
+
+            <div id="emptyState" hidden>
+                <p>No internships match your filters.</p>
+                <button id="clearFilters" type="button">Clear filters</button>
+            </div>
+
+            <div id="jobList" class="job-list"></div>
+
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

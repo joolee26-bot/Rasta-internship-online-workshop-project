@@ -1,0 +1,57 @@
+
+[
+  {
+    "id": "rj-101",
+    "title": "Frontend Developer Intern",
+    "company": "Patang Labs",
+    "city": "Indore",
+    "remote": false,
+    "stipend": 12000,
+    "skills": ["HTML", "CSS", "JavaScript"]
+  },
+  {
+    "id": "rj-102",
+    "title": "React Developer Intern",
+    "company": "Kosh Finance",
+    "city": "Bengaluru",
+    "remote": true,
+    "stipend": 20000,
+    "skills": ["React", "JavaScript"]
+  },
+  {
+    "id": "rj-103",
+    "title": "Web Design Intern",
+    "company": "Bunai Crafts",
+    "city": "Jaipur",
+    "remote": true,
+    "stipend": 8000,
+    "skills": ["HTML", "CSS", "Figma"]
+  },
+  {
+    "id": "rj-104",
+    "title": "Full Stack Intern",
+    "company": "Sadak Logistics",
+    "city": "Pune",
+    "remote": false,
+    "stipend": 15000,
+    "skills": ["React", "Node.js"]
+  },
+  {
+    "id": "rj-105",
+    "title": "UI Developer Intern",
+    "company": "Neem Health",
+    "city": "Kochi",
+    "remote": true,
+    "stipend": 10000,
+    "skills": ["JavaScript", "CSS"]
+  },
+  {
+    "id": "rj-106",
+    "title": "JavaScript Intern",
+    "company": "Tarang Media",
+    "city": "Lucknow",
+    "remote": false,
+    "stipend": null,
+    "skills": ["JavaScript"]
+  }
+]
